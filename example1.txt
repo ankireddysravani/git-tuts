@@ -1,0 +1,2 @@
+send one file to staging area.
+we can send single files to staging area and multiple files can send to remote and local repository.
