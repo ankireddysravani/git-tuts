@@ -4,3 +4,5 @@ git init-----inialize the git
 git status----to check the status.
 git commit--to push the data to local repository
 heelo git commands
+heyy
+hello
